@@ -1,0 +1,24 @@
+# Prerequisites: ignore all dependency folders anywhere in the project
+node_modules/
+dist/
+build/
+
+# Security: NEVER upload these files anywhere in the project
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
